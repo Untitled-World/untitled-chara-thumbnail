@@ -3,7 +3,7 @@
   "name": "untitled-thumbnail",
   "kind": "thumbnail",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-11-28T06:15:32.306926+00:00",
+  "updatedAt": "2026-11-28T07:56:19.317905+00:00",
   "bundleCount": 72,
   "fileCount": 18602,
   "totalBytes": 424472434,
@@ -148824,5 +148824,440 @@
       "width": 128,
       "height": 128
     }
-  ]
+  ],
+  "bundles": [
+    {
+      "bundleName": "thumbnail/ad_reward",
+      "path": "bundles/thumbnail/ad_reward",
+      "sha256": "f5cf7779aa3022403fc90ebb2d4d0a9e965616e49a7f043c78aa93f60f87281e",
+      "size": 102950
+    },
+    {
+      "bundleName": "thumbnail/ad_reward_present",
+      "path": "bundles/thumbnail/ad_reward_present",
+      "sha256": "49fb42c26389657771df650dc6c5a1ca8a32682f899d70ba91f26d53277ff6f0",
+      "size": 10171
+    },
+    {
+      "bundleName": "thumbnail/another_cut_in",
+      "path": "bundles/thumbnail/another_cut_in",
+      "sha256": "c4ec0ab99c14e399c5bddba6cc129a4e13718ca8359c05720ba8a0e9997ea943",
+      "size": 8449
+    },
+    {
+      "bundleName": "thumbnail/areaitem",
+      "path": "bundles/thumbnail/areaitem",
+      "sha256": "b9fb1c037b77471546817d70fc8cf6fdf28d1403ec373fc92a97af869d285b97",
+      "size": 897360
+    },
+    {
+      "bundleName": "thumbnail/avatar_accessory",
+      "path": "bundles/thumbnail/avatar_accessory",
+      "sha256": "fce4bc970f74d174cf7245326cf5fc80bb9ba798db872166c2399fe9447a4470",
+      "size": 332643
+    },
+    {
+      "bundleName": "thumbnail/avatar_coordinate",
+      "path": "bundles/thumbnail/avatar_coordinate",
+      "sha256": "c0474c87be7bb955a6ef046a0b0a865dc4dcf548e1dc7abd758b61a1839971f5",
+      "size": 494597
+    },
+    {
+      "bundleName": "thumbnail/avatar_costume",
+      "path": "bundles/thumbnail/avatar_costume",
+      "sha256": "bc0c7e1a92d7c1f06014a7b757a796fe00eafd67d6faa5a50fd2c76d569deff8",
+      "size": 791917
+    },
+    {
+      "bundleName": "thumbnail/avatar_motion",
+      "path": "bundles/thumbnail/avatar_motion",
+      "sha256": "6d3cdb632265089abb0e9a84313eefabcdac41a632553144e03074ab50467bcc",
+      "size": 65460
+    },
+    {
+      "bundleName": "thumbnail/avatar_motion_trim",
+      "path": "bundles/thumbnail/avatar_motion_trim",
+      "sha256": "354b6d0b1f066541c9275495351237198c62ba1d8730519963def7d9657aff89",
+      "size": 49542
+    },
+    {
+      "bundleName": "thumbnail/boost_item",
+      "path": "bundles/thumbnail/boost_item",
+      "sha256": "185e1b711e812941fefefde5425becd8ce9e20c338caa829cc71a0b6e33af423",
+      "size": 119364
+    },
+    {
+      "bundleName": "thumbnail/boost_present",
+      "path": "bundles/thumbnail/boost_present",
+      "sha256": "84d22b9602e1b97d88c3884de47fe48331d1d160db1055b86f73734380e77174",
+      "size": 14478
+    },
+    {
+      "bundleName": "thumbnail/chara",
+      "path": "bundles/thumbnail/chara",
+      "sha256": "8443bd7b8d5a5183107f57b2f27d6befac49100deb19b46cf0da3557dfda6382",
+      "size": 18634557
+    },
+    {
+      "bundleName": "thumbnail/character_rank_exp",
+      "path": "bundles/thumbnail/character_rank_exp",
+      "sha256": "bf8b81a739dcc51b352da8dea944a528eea60a475bfc0d886ee566f5bd95447a",
+      "size": 3762
+    },
+    {
+      "bundleName": "thumbnail/collection",
+      "path": "bundles/thumbnail/collection",
+      "sha256": "ab4bd7821a9089f13c0768a50f72791b7ff0aa80ee978cc300029724d4a01745",
+      "size": 6268015
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_airi",
+      "path": "bundles/thumbnail/common_event/badge_airi",
+      "sha256": "c4c1a1aa236cdb8c6b6f6146ff526b1622f9bc97218c5d6f09f1f1aaf863922d",
+      "size": 18353
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_akito",
+      "path": "bundles/thumbnail/common_event/badge_akito",
+      "sha256": "7a77d0fb4952d89928359c4afaf81604f6d31fe38a507bd4d17b223199eca2c8",
+      "size": 19682
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_all",
+      "path": "bundles/thumbnail/common_event/badge_all",
+      "sha256": "11524c18beab3126cb9b22b3b9ef6a8e3fdbb762b89dd1d3f06b84ed58945a1c",
+      "size": 20936
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_an",
+      "path": "bundles/thumbnail/common_event/badge_an",
+      "sha256": "4da6f7b41e179877b6711f3b31c567b7af897bfe9e53a3ca4413466927e20d2f",
+      "size": 19725
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_cool",
+      "path": "bundles/thumbnail/common_event/badge_cool",
+      "sha256": "c59869a574c315e1e5579f3e96e9d39df49fb56a90cc9f8dec6a3a78f7c9a534",
+      "size": 19743
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_cute",
+      "path": "bundles/thumbnail/common_event/badge_cute",
+      "sha256": "4ef84ff5b44dcf2e5cd6aa500a1345b63a46326cb2cdf537e2e7b87a18f6cbee",
+      "size": 19368
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_emu",
+      "path": "bundles/thumbnail/common_event/badge_emu",
+      "sha256": "3c4798123afb06c0102c3fbdada49abef76ec9c9fd4db385d5c45a35d4743928",
+      "size": 18877
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_ena",
+      "path": "bundles/thumbnail/common_event/badge_ena",
+      "sha256": "3aafd90085ae2fe478b0d97d9ae168df0dc828b08419ea974939b3f85cf9742b",
+      "size": 18919
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_happy",
+      "path": "bundles/thumbnail/common_event/badge_happy",
+      "sha256": "3e27d4a0717ef57c7fda62fb1812ebc13e4fcc5d33765c78ab6d46ebf80919eb",
+      "size": 19268
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_haruka",
+      "path": "bundles/thumbnail/common_event/badge_haruka",
+      "sha256": "3b5fbdee8bf10c3a414928a827903d447d0b340f7a393a01d23eb37ac713fe17",
+      "size": 18401
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_honami",
+      "path": "bundles/thumbnail/common_event/badge_honami",
+      "sha256": "e6b1dfd215e53722fdf925b5dafe4cf766a2d95a9d79ab5554f0d6c96fd2bd98",
+      "size": 19108
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_ichika",
+      "path": "bundles/thumbnail/common_event/badge_ichika",
+      "sha256": "e9e27dd890af077a9714b43dd8f0a9901659e5c9d403e58659b4d23a92160ba5",
+      "size": 19187
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_idol",
+      "path": "bundles/thumbnail/common_event/badge_idol",
+      "sha256": "4d8981e670ffb570dd012d8e782eabb4fb08f5c4bcba00d5b0bf424c804b21bd",
+      "size": 18865
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_kaito",
+      "path": "bundles/thumbnail/common_event/badge_kaito",
+      "sha256": "8e27ee9fcbed920f2e5b1efb751607a7d86e1a665fb4b9e669043d5ad891b45e",
+      "size": 18039
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_kanade",
+      "path": "bundles/thumbnail/common_event/badge_kanade",
+      "sha256": "ccdfa1421a632043ff36cddc69b1963a19a538a04270f950d730987d5196ad4a",
+      "size": 19070
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_kohane",
+      "path": "bundles/thumbnail/common_event/badge_kohane",
+      "sha256": "9992191bcdd3ce9454f0c2d329c90491cc6e32f66cc96786d13b648325171e61",
+      "size": 19632
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_len",
+      "path": "bundles/thumbnail/common_event/badge_len",
+      "sha256": "4adc847f888640f8ee8e098a2fb1f8adae741cb47ac6e080f90d710db20ba0ee",
+      "size": 17986
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_light_sound",
+      "path": "bundles/thumbnail/common_event/badge_light_sound",
+      "sha256": "9f0aeaa520d9f98280cc8e068f2e627531fd16eec5d95e4e4babd5b4f33ed227",
+      "size": 19578
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_luka",
+      "path": "bundles/thumbnail/common_event/badge_luka",
+      "sha256": "2be838daa245e410dd22ff34ed08db428a6c6da571c25b7b7f701b0de0ef5c80",
+      "size": 17792
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_mafuyu",
+      "path": "bundles/thumbnail/common_event/badge_mafuyu",
+      "sha256": "92c1983d450aa4c08ecc829ab895071c5b61ef4d4b70e21b3334466b056cffd3",
+      "size": 18993
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_meiko",
+      "path": "bundles/thumbnail/common_event/badge_meiko",
+      "sha256": "1eac3a507fb4be0ee2f29a8175bb1afac027b64518a8af18d9d3b64047d65e5d",
+      "size": 17987
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_miku",
+      "path": "bundles/thumbnail/common_event/badge_miku",
+      "sha256": "57f0d360ef9d22f8e8cb3b54d5efb29f6a1bd035ee54f6131d5859cd0a30d244",
+      "size": 18054
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_minori",
+      "path": "bundles/thumbnail/common_event/badge_minori",
+      "sha256": "10dfb10c4f0a854c1f86364e55918927c55c75370efad037dcce46925824f074",
+      "size": 18292
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_mizuki",
+      "path": "bundles/thumbnail/common_event/badge_mizuki",
+      "sha256": "93fa4f1b555f755fa00800b15753b83a13c4e39d71e3141cc7f52bc2d1b5f16e",
+      "size": 18942
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_mysterious",
+      "path": "bundles/thumbnail/common_event/badge_mysterious",
+      "sha256": "52dc3e0f6c329cf68ea48f6057d5f7561870302abc233e97c9b5161051764dca",
+      "size": 19357
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_nene",
+      "path": "bundles/thumbnail/common_event/badge_nene",
+      "sha256": "bca88e3f500f1a110356b65837862a5d025e1575dd20a359b959b059dcd88d2d",
+      "size": 18954
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_piapro",
+      "path": "bundles/thumbnail/common_event/badge_piapro",
+      "sha256": "8d2fa2b6f7f36275222abeb1c71ff0e06b3e0bc68b97fb4ef702c85510e090dc",
+      "size": 18308
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_pure",
+      "path": "bundles/thumbnail/common_event/badge_pure",
+      "sha256": "77e8697c4389ca0d31925223ff426b9398cfcb5350e0b9daacb2595a0b68a748",
+      "size": 19413
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_rin",
+      "path": "bundles/thumbnail/common_event/badge_rin",
+      "sha256": "65eeffea234d6be60680867b9e1bc02b7e299d05a255dd6d63b4dcd5793fe88f",
+      "size": 17938
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_rui",
+      "path": "bundles/thumbnail/common_event/badge_rui",
+      "sha256": "674010f13a995e8b8538b38bc3ad45a455c556f55a993814b9ebfd3587eee598",
+      "size": 18940
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_saki",
+      "path": "bundles/thumbnail/common_event/badge_saki",
+      "sha256": "38910d612177721051a0f0070d5c13c93619055cac2669cfca104bde237300fc",
+      "size": 18947
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_school_refusal",
+      "path": "bundles/thumbnail/common_event/badge_school_refusal",
+      "sha256": "07950f75cf8e2fbb4bed24b9cf2250e1cf7302b1ba48a806a236e246b40b18cc",
+      "size": 19454
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_shiho",
+      "path": "bundles/thumbnail/common_event/badge_shiho",
+      "sha256": "97bf3df0b17c05d59eceb7c6a3bf2d1f12b8a98793018efd6264a616bacbe76e",
+      "size": 19032
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_shizuku",
+      "path": "bundles/thumbnail/common_event/badge_shizuku",
+      "sha256": "ebb382d72aea06d7ad072ab5e489bbb3600abb69fa51d80f33e17c645d9731f8",
+      "size": 18456
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_street",
+      "path": "bundles/thumbnail/common_event/badge_street",
+      "sha256": "b46991be4e567ad016cf301bc8f18ea9802c8421c7284498a36d81acafb07d2f",
+      "size": 20149
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_theme_park",
+      "path": "bundles/thumbnail/common_event/badge_theme_park",
+      "sha256": "56af6f8ac34a9a54a112923cedbb5f1ccf6d38b341b97a699e798142e776a66e",
+      "size": 24369
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_touya",
+      "path": "bundles/thumbnail/common_event/badge_touya",
+      "sha256": "fa3857b53fa4b7f3153d3242bd29ce5604ee5b50161eb88556327bab533aebf8",
+      "size": 19744
+    },
+    {
+      "bundleName": "thumbnail/common_event/badge_tsukasa",
+      "path": "bundles/thumbnail/common_event/badge_tsukasa",
+      "sha256": "2899a969e1c0ec5087b5af01b60c4c4fa6737f35a9ded936246862c095fc0b23",
+      "size": 18860
+    },
+    {
+      "bundleName": "thumbnail/common_event/heart",
+      "path": "bundles/thumbnail/common_event/heart",
+      "sha256": "4ba3b875d5bd5ea43f3bf95fc0449721d506753af6d5381c1770f5444c2fa10f",
+      "size": 21379
+    },
+    {
+      "bundleName": "thumbnail/common_event/icon_point",
+      "path": "bundles/thumbnail/common_event/icon_point",
+      "sha256": "0bf2726c666e361766712a03daa9d13b3502c14c8f43019bce766a26145f557c",
+      "size": 7611
+    },
+    {
+      "bundleName": "thumbnail/common_material",
+      "path": "bundles/thumbnail/common_material",
+      "sha256": "31c0651aa0c05d0aa72c99502b46b5027d2d56aac2a580350fcabcad927e7dba",
+      "size": 31392
+    },
+    {
+      "bundleName": "thumbnail/costume",
+      "path": "bundles/thumbnail/costume",
+      "sha256": "edfd032be7e7b3e05ca0c6ebda32f4573bb5fa6992338417643d3177009382d9",
+      "size": 44870214
+    },
+    {
+      "bundleName": "thumbnail/gacha_item",
+      "path": "bundles/thumbnail/gacha_item",
+      "sha256": "5888666225b5032c23124305782eaba45aa6c4020c7376569e48fbf707f4ee23",
+      "size": 24367
+    },
+    {
+      "bundleName": "thumbnail/gacha_ticket",
+      "path": "bundles/thumbnail/gacha_ticket",
+      "sha256": "da59ba3008d3e5ea0a824b202a76b3e0479f17f5168c94fda77148153c610763",
+      "size": 56270
+    },
+    {
+      "bundleName": "thumbnail/material",
+      "path": "bundles/thumbnail/material",
+      "sha256": "366086904da643fe37407885ec090f5f7b81504335021a343d39ea4c493e1459",
+      "size": 1041291
+    },
+    {
+      "bundleName": "thumbnail/material_exchange",
+      "path": "bundles/thumbnail/material_exchange",
+      "sha256": "ae3d4d31246467c9680f1698e5bf7fca43ff5455ca7a53856997d4112f2984c1",
+      "size": 257561
+    },
+    {
+      "bundleName": "thumbnail/music_jacket",
+      "path": "bundles/thumbnail/music_jacket",
+      "sha256": "f0da21406c8560b0367fcc5c3ce8518924d7cb8376d352533f0ae24fb6ad0168",
+      "size": 19248313
+    },
+    {
+      "bundleName": "thumbnail/penlight",
+      "path": "bundles/thumbnail/penlight",
+      "sha256": "739daa3529a6e9d23590716702e57721c318d7eb6d01d5ece037a47470cc8118",
+      "size": 516099
+    },
+    {
+      "bundleName": "thumbnail/player_frame",
+      "path": "bundles/thumbnail/player_frame",
+      "sha256": "7c67678caf3f34acab074ff241aaf2aed562bbbab0ee781a2b9d9b982ab30e6e",
+      "size": 89042
+    },
+    {
+      "bundleName": "thumbnail/practice_ticket",
+      "path": "bundles/thumbnail/practice_ticket",
+      "sha256": "2dd2c77f99e19b7fd27d891dc805cf25913619d54341649aca304813823fc6d5",
+      "size": 129946
+    },
+    {
+      "bundleName": "thumbnail/resource_box",
+      "path": "bundles/thumbnail/resource_box",
+      "sha256": "68c167b72f9d4c8b490063cf70dee73b87c1590c0c6a8e904f6b776347570099",
+      "size": 1281545
+    },
+    {
+      "bundleName": "thumbnail/serial_code_item",
+      "path": "bundles/thumbnail/serial_code_item",
+      "sha256": "da7469669fd45ef86c68f90756406559cb31e7eccd2293e89f1cc744b869e3b9",
+      "size": 5640
+    },
+    {
+      "bundleName": "thumbnail/skill_practice_ticket",
+      "path": "bundles/thumbnail/skill_practice_ticket",
+      "sha256": "16c6029a5b5016dc2e4dd017623e69bebfa101556e7c8a20570cd0e67f2c51c0",
+      "size": 168583
+    },
+    {
+      "bundleName": "thumbnail/streaming_live",
+      "path": "bundles/thumbnail/streaming_live",
+      "sha256": "7cb9d9dc73a43312e17c07b447648ca8407b045abfb3b45f0adceb8ea24a2628",
+      "size": 85983
+    },
+    {
+      "bundleName": "thumbnail/total_power",
+      "path": "bundles/thumbnail/total_power",
+      "sha256": "6c7ed1056936bfaffd8c2a5e370fdb372308641c91e6f7992ee23359c0668277",
+      "size": 3992
+    },
+    {
+      "bundleName": "thumbnail/virtual_live_item",
+      "path": "bundles/thumbnail/virtual_live_item",
+      "sha256": "6e0c76731478cd7330b0890a05b5e23174b7c1f0b5a0cbbad184bfd9bd1e655f",
+      "size": 941869
+    },
+    {
+      "bundleName": "thumbnail/virtual_live_pamphlet",
+      "path": "bundles/thumbnail/virtual_live_pamphlet",
+      "sha256": "d7745183921654a908dbb117b78c64cc57ab5a54575c3c9422802e8580764a5a",
+      "size": 53628
+    },
+    {
+      "bundleName": "thumbnail/virtual_live_transition_item",
+      "path": "bundles/thumbnail/virtual_live_transition_item",
+      "sha256": "ea325fb660d3505d1d936fbb6bcf03bd272e4b7d06d42cb7b8a755a3bc130fda",
+      "size": 10481
+    }
+  ],
+  "bundleBytes": 97365189
 }
