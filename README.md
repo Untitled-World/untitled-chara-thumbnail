@@ -1,4 +1,4 @@
-# untitled-chara-thumbnail
+# untitled-thumbnail
 
 プロジェクトセカイのサムネイル（thumbnail）アセットを配置するリポジトリ。
 
@@ -10,4 +10,4 @@
 - `index.json`に、全ファイルのパス・SHA-256・サイズ・寸法の一覧があります
 - `repo.json`に、このリポジトリの種別とURLの組み立て方が書いてあります
 
-配信はGitHub Pages経由です（https://untitled-world.github.io/untitled-chara-thumbnail/）。
+配信はGitHub Pages経由です（https://untitled-world.github.io/untitled-thumbnail/）。
